@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-11-30T01:02:17.830610+00:00",
+  "updated": "2026-11-30T09:45:22.936953+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -469,7 +469,7 @@
         },
         {
           "title": "Net Lending to Individuals m/m",
-          "datetime": "2026-11-30T04:30:00-05:00",
+          "datetime": "2026-11-30T04:32:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
