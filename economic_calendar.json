@@ -1,8 +1,8 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-02T09:20:54.585360+00:00",
-  "count": 101,
+  "updated": "2026-12-03T11:47:29.132910+00:00",
+  "count": 100,
   "events": [
     {
       "id": null,
@@ -1206,21 +1206,6 @@
     },
     {
       "id": null,
-      "date": "2026-12-03T05:18:00-05:00",
-      "time": "",
-      "datetime": "2026-12-03T05:18:00-05:00",
-      "currency": "EUR",
-      "impact": "Low",
-      "title": "French 10-y Bond Auction",
-      "actual": "",
-      "forecast": "",
-      "previous": "",
-      "direction": "Unknown",
-      "indicator_direction": "Neutral",
-      "strength": "Unknown"
-    },
-    {
-      "id": null,
       "date": "2026-12-03T05:30:00-05:00",
       "time": "",
       "datetime": "2026-12-03T05:30:00-05:00",
@@ -1318,7 +1303,7 @@
       "impact": "Low",
       "title": "Natural Gas Storage",
       "actual": "",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
