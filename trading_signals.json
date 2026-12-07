@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-07T09:45:25.846027+00:00",
+  "updated": "2026-12-07T23:21:53.683927+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -240,7 +240,7 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 20,
+      "unknown_score": 19,
       "events": [
         {
           "title": "German Factory Orders m/m",
@@ -369,14 +369,6 @@
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
-        },
-        {
-          "title": "Italian 10-y Bond Auction",
-          "datetime": "2026-12-11T05:33:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
         }
       ]
     },
@@ -385,7 +377,7 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 17,
+      "unknown_score": 18,
       "events": [
         {
           "title": "Lloyds HPI m/m",
@@ -430,6 +422,14 @@
         {
           "title": "10-y Bond Auction",
           "datetime": "2026-12-08T05:33:00-05:00",
+          "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
+        {
+          "title": "MPC Member Breeden Speaks",
+          "datetime": "2026-12-09T05:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -717,7 +717,7 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 13,
+      "unknown_score": 14,
       "events": [
         {
           "title": "ANZ Job Advertisements m/m",
@@ -763,6 +763,14 @@
           "title": "RBA Press Conference",
           "datetime": "2026-12-07T23:30:00-05:00",
           "impact": "High",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
+        {
+          "title": "Mid-Year Economic and Fiscal Outlook",
+          "datetime": "2026-12-10T19:03:00-05:00",
+          "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
