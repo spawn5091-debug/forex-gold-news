@@ -1,13 +1,13 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-08T08:21:42.155756+00:00",
+  "updated": "2026-12-08T20:38:44.331107+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 45,
+      "unknown_score": 47,
       "events": [
         {
           "title": "Consumer Credit m/m",
@@ -27,7 +27,7 @@
         },
         {
           "title": "ADP Weekly Employment Change",
-          "datetime": "2026-12-08T08:15:00-05:00",
+          "datetime": "2026-12-08T08:14:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Higher",
@@ -35,7 +35,7 @@
         },
         {
           "title": "ADP Weekly Employment Change",
-          "datetime": "2026-12-08T08:16:00-05:00",
+          "datetime": "2026-12-08T08:15:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Higher",
@@ -61,6 +61,14 @@
           "title": "Trade Balance",
           "datetime": "2026-12-08T08:30:00-05:00",
           "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
+        {
+          "title": "Treasury Sec Bessent Speaks",
+          "datetime": "2026-12-08T09:30:00-05:00",
+          "impact": "Medium",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
@@ -421,7 +429,7 @@
         },
         {
           "title": "10-y Bond Auction",
-          "datetime": "2026-12-08T05:33:00-05:00",
+          "datetime": "2026-12-08T05:02:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
