@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-09T05:03:56.878688+00:00",
+  "updated": "2026-12-09T18:51:25.724556+00:00",
   "count": 98,
   "events": [
     {
@@ -808,7 +808,7 @@
       "impact": "Low",
       "title": "Existing Home Sales",
       "actual": "",
-      "forecast": "3.65B",
+      "forecast": "3.65M",
       "previous": "3.75M",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
