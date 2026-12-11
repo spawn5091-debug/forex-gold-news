@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-10T07:58:00.310057+00:00",
+  "updated": "2026-12-11T01:19:44.492972+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -203,7 +203,7 @@
         },
         {
           "title": "Federal Budget Balance",
-          "datetime": "2026-12-10T14:00:00-05:00",
+          "datetime": "2026-12-10T13:58:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -777,7 +777,7 @@
         },
         {
           "title": "Mid-Year Economic and Fiscal Outlook",
-          "datetime": "2026-12-10T19:03:00-05:00",
+          "datetime": "2026-12-10T16:30:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",

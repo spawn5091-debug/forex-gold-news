@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-10T07:58:00.249133+00:00",
+  "updated": "2026-12-11T01:19:44.435129+00:00",
   "count": 98,
   "events": [
     {
@@ -1176,9 +1176,9 @@
     },
     {
       "id": null,
-      "date": "2026-12-10T14:00:00-05:00",
+      "date": "2026-12-10T13:58:00-05:00",
       "time": "",
-      "datetime": "2026-12-10T14:00:00-05:00",
+      "datetime": "2026-12-10T13:58:00-05:00",
       "currency": "USD",
       "impact": "Low",
       "title": "Federal Budget Balance",
@@ -1194,27 +1194,27 @@
       "date": "2026-12-10T16:30:00-05:00",
       "time": "",
       "datetime": "2026-12-10T16:30:00-05:00",
-      "currency": "NZD",
-      "impact": "Low",
-      "title": "BusinessNZ Manufacturing Index",
-      "actual": "",
-      "forecast": "",
-      "previous": "54.9",
-      "direction": "Unknown",
-      "indicator_direction": "Neutral",
-      "strength": "Unknown"
-    },
-    {
-      "id": null,
-      "date": "2026-12-10T19:03:00-05:00",
-      "time": "",
-      "datetime": "2026-12-10T19:03:00-05:00",
       "currency": "AUD",
       "impact": "Low",
       "title": "Mid-Year Economic and Fiscal Outlook",
       "actual": "",
       "forecast": "",
       "previous": "",
+      "direction": "Unknown",
+      "indicator_direction": "Neutral",
+      "strength": "Unknown"
+    },
+    {
+      "id": null,
+      "date": "2026-12-10T16:30:00-05:00",
+      "time": "",
+      "datetime": "2026-12-10T16:30:00-05:00",
+      "currency": "NZD",
+      "impact": "Low",
+      "title": "BusinessNZ Manufacturing Index",
+      "actual": "",
+      "forecast": "",
+      "previous": "54.9",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
       "strength": "Unknown"
