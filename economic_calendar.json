@@ -1,8 +1,8 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-14T04:37:49.064104+00:00",
-  "count": 122,
+  "updated": "2026-12-14T21:36:35.823351+00:00",
+  "count": 121,
   "events": [
     {
       "id": null,
@@ -135,21 +135,6 @@
       "actual": "",
       "forecast": "1.9%",
       "previous": "1.8%",
-      "direction": "Unknown",
-      "indicator_direction": "Neutral",
-      "strength": "Unknown"
-    },
-    {
-      "id": null,
-      "date": "2026-12-14T08:30:00-05:00",
-      "time": "",
-      "datetime": "2026-12-14T08:30:00-05:00",
-      "currency": "CAD",
-      "impact": "Medium",
-      "title": "Common CPI y/y",
-      "actual": "",
-      "forecast": "2.6%",
-      "previous": "2.5%",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
       "strength": "Unknown"
