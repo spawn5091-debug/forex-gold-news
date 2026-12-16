@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-15T15:41:15.968506+00:00",
+  "updated": "2026-12-16T07:29:06.316809+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -465,7 +465,7 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 35,
+      "unknown_score": 36,
       "events": [
         {
           "title": "Rightmove HPI m/m",
@@ -599,6 +599,14 @@
           "title": "Official Bank Rate",
           "datetime": "2026-12-17T07:00:00-05:00",
           "impact": "High",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
+        {
+          "title": "BOE Inflation Letter",
+          "datetime": "2026-12-17T07:00:00-05:00",
+          "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
@@ -937,7 +945,7 @@
         },
         {
           "title": "MI Leading Index m/m",
-          "datetime": "2026-12-15T18:30:00-05:00",
+          "datetime": "2026-12-15T19:02:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
