@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-17T13:06:12.206505+00:00",
+  "updated": "2026-12-17T18:21:54.022780+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -788,7 +788,7 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 21,
+      "unknown_score": 20,
       "events": [
         {
           "title": "CPI m/m",
@@ -864,14 +864,6 @@
         },
         {
           "title": "IPPI m/m",
-          "datetime": "2026-12-17T08:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "NHPI m/m",
           "datetime": "2026-12-17T08:30:00-05:00",
           "impact": "Low",
           "direction": "Unknown",

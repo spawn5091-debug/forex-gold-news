@@ -1,8 +1,8 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-17T13:06:12.152326+00:00",
-  "count": 122,
+  "updated": "2026-12-17T18:21:53.972977+00:00",
+  "count": 121,
   "events": [
     {
       "id": null,
@@ -1350,21 +1350,6 @@
       "actual": "",
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "direction": "Unknown",
-      "indicator_direction": "Neutral",
-      "strength": "Unknown"
-    },
-    {
-      "id": null,
-      "date": "2026-12-17T08:30:00-05:00",
-      "time": "",
-      "datetime": "2026-12-17T08:30:00-05:00",
-      "currency": "CAD",
-      "impact": "Low",
-      "title": "NHPI m/m",
-      "actual": "",
-      "forecast": "-0.1%",
-      "previous": "-0.2%",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
       "strength": "Unknown"
