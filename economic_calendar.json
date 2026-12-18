@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-18T01:34:07.603631+00:00",
+  "updated": "2026-12-18T07:09:10.076302+00:00",
   "count": 121,
   "events": [
     {
@@ -1581,9 +1581,9 @@
     },
     {
       "id": null,
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "time": "",
-      "datetime": "2026-12-17T22:30:00-05:00",
+      "datetime": "2026-12-17T21:53:00-05:00",
       "currency": "JPY",
       "impact": "High",
       "title": "BOJ Policy Rate",
@@ -1596,9 +1596,9 @@
     },
     {
       "id": null,
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "time": "",
-      "datetime": "2026-12-17T22:30:00-05:00",
+      "datetime": "2026-12-17T21:53:00-05:00",
       "currency": "JPY",
       "impact": "High",
       "title": "Monetary Policy Statement",

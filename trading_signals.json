@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-18T01:34:07.652724+00:00",
+  "updated": "2026-12-18T07:09:10.125690+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -718,7 +718,7 @@
         },
         {
           "title": "BOJ Policy Rate",
-          "datetime": "2026-12-17T22:30:00-05:00",
+          "datetime": "2026-12-17T21:53:00-05:00",
           "impact": "High",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -726,7 +726,7 @@
         },
         {
           "title": "Monetary Policy Statement",
-          "datetime": "2026-12-17T22:30:00-05:00",
+          "datetime": "2026-12-17T21:53:00-05:00",
           "impact": "High",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
