@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-21T06:14:24.061563+00:00",
+  "updated": "2026-12-21T15:37:09.538955+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -210,8 +210,16 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 9,
+      "unknown_score": 10,
       "events": [
+        {
+          "title": "BOJ Core CPI y/y",
+          "datetime": "2026-12-22T00:00:00-05:00",
+          "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
         {
           "title": "Monetary Policy Meeting Minutes",
           "datetime": "2026-12-22T18:50:00-05:00",
