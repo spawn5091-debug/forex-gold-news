@@ -1,6 +1,6 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-23T09:13:23.400624+00:00",
+  "updated": "2026-12-23T16:40:05.242364+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
@@ -98,6 +98,14 @@
           "strength": "Unknown"
         },
         {
+          "title": "Unemployment Claims",
+          "datetime": "2026-12-23T08:30:00-05:00",
+          "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Lower",
+          "strength": "Unknown"
+        },
+        {
           "title": "New Home Sales",
           "datetime": "2026-12-23T10:00:00-05:00",
           "impact": "Low",
@@ -119,14 +127,6 @@
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Unemployment Claims",
-          "datetime": "2026-12-24T08:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Lower",
           "strength": "Unknown"
         }
       ]

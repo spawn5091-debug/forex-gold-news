@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-23T09:13:23.349445+00:00",
+  "updated": "2026-12-23T16:40:05.192034+00:00",
   "count": 37,
   "events": [
     {
@@ -411,6 +411,21 @@
     },
     {
       "id": null,
+      "date": "2026-12-23T08:30:00-05:00",
+      "time": "",
+      "datetime": "2026-12-23T08:30:00-05:00",
+      "currency": "USD",
+      "impact": "Low",
+      "title": "Unemployment Claims",
+      "actual": "",
+      "forecast": "190K",
+      "previous": "181K",
+      "direction": "Unknown",
+      "indicator_direction": "Lower",
+      "strength": "Unknown"
+    },
+    {
+      "id": null,
       "date": "2026-12-23T10:00:00-05:00",
       "time": "",
       "datetime": "2026-12-23T10:00:00-05:00",
@@ -497,21 +512,6 @@
       "previous": "",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
-      "strength": "Unknown"
-    },
-    {
-      "id": null,
-      "date": "2026-12-24T08:30:00-05:00",
-      "time": "",
-      "datetime": "2026-12-24T08:30:00-05:00",
-      "currency": "USD",
-      "impact": "Low",
-      "title": "Unemployment Claims",
-      "actual": "",
-      "forecast": "190K",
-      "previous": "181K",
-      "direction": "Unknown",
-      "indicator_direction": "Lower",
       "strength": "Unknown"
     },
     {
