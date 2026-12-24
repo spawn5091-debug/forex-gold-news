@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-24T01:51:30.069234+00:00",
+  "updated": "2026-12-24T07:58:03.814555+00:00",
   "count": 37,
   "events": [
     {
@@ -501,9 +501,9 @@
     },
     {
       "id": null,
-      "date": "2026-12-23T20:05:00-05:00",
+      "date": "2026-12-23T22:44:00-05:00",
       "time": "",
-      "datetime": "2026-12-23T20:05:00-05:00",
+      "datetime": "2026-12-23T22:44:00-05:00",
       "currency": "JPY",
       "impact": "High",
       "title": "BOJ Gov Ueda Speaks",
