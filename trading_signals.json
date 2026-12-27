@@ -1,33 +1,41 @@
 {
   "source": "forex-gold-news",
-  "updated": "2026-12-27T01:27:40.578935+00:00",
+  "updated": "2026-12-27T07:39:29.592003+00:00",
   "currency_bias": {
     "USD": {
       "currency": "USD",
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 21,
+      "unknown_score": 12,
       "events": [
         {
-          "title": "ADP Weekly Employment Change",
-          "datetime": "2026-12-22T08:15:00-05:00",
+          "title": "Goods Trade Balance",
+          "datetime": "2026-12-28T08:30:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
-          "indicator_direction": "Higher",
+          "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
-          "title": "CB Consumer Confidence",
-          "datetime": "2026-12-22T10:00:00-05:00",
-          "impact": "Medium",
+          "title": "Prelim Wholesale Inventories m/m",
+          "datetime": "2026-12-28T08:30:00-05:00",
+          "impact": "Low",
           "direction": "Unknown",
-          "indicator_direction": "Higher",
+          "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
-          "title": "Richmond Manufacturing Index",
-          "datetime": "2026-12-22T10:00:00-05:00",
+          "title": "HPI m/m",
+          "datetime": "2026-12-29T09:00:00-05:00",
+          "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
+        {
+          "title": "S&P/CS Composite-20 HPI y/y",
+          "datetime": "2026-12-29T09:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -35,95 +43,47 @@
         },
         {
           "title": "API Weekly Statistical Bulletin",
-          "datetime": "2026-12-22T16:30:00-05:00",
+          "datetime": "2026-12-29T16:30:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
-          "title": "Core PCE Price Index m/m",
-          "datetime": "2026-12-23T08:30:00-05:00",
+          "title": "Chicago PMI",
+          "datetime": "2026-12-30T09:45:00-05:00",
+          "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Higher",
+          "strength": "Unknown"
+        },
+        {
+          "title": "Crude Oil Inventories",
+          "datetime": "2026-12-30T10:30:00-05:00",
+          "impact": "Low",
+          "direction": "Unknown",
+          "indicator_direction": "Neutral",
+          "strength": "Unknown"
+        },
+        {
+          "title": "FOMC Meeting Minutes",
+          "datetime": "2026-12-30T14:00:00-05:00",
           "impact": "High",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Final GDP q/q",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "High",
-          "direction": "Unknown",
-          "indicator_direction": "Higher",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Final GDP Price Index q/q",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "Medium",
-          "direction": "Unknown",
-          "indicator_direction": "Higher",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Core Durable Goods Orders m/m",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Higher",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Durable Goods Orders m/m",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Higher",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Personal Income m/m",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Personal Spending m/m",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
           "title": "Unemployment Claims",
-          "datetime": "2026-12-23T08:30:00-05:00",
+          "datetime": "2026-12-31T08:30:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Lower",
           "strength": "Unknown"
         },
         {
-          "title": "New Home Sales",
-          "datetime": "2026-12-23T10:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Crude Oil Inventories",
-          "datetime": "2026-12-23T10:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
           "title": "Natural Gas Storage",
-          "datetime": "2026-12-23T12:00:00-05:00",
+          "datetime": "2026-12-31T10:30:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -139,24 +99,24 @@
       "unknown_score": 3,
       "events": [
         {
-          "title": "German Buba Monthly Report",
-          "datetime": "2026-12-21T06:00:00-05:00",
+          "title": "Spanish Flash CPI y/y",
+          "datetime": "2026-12-30T03:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
-          "title": "Consumer Confidence",
-          "datetime": "2026-12-21T10:00:00-05:00",
+          "title": "M3 Money Supply y/y",
+          "datetime": "2026-12-30T04:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
-          "indicator_direction": "Higher",
+          "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
-          "title": "German Import Prices m/m",
-          "datetime": "2026-12-23T02:00:00-05:00",
+          "title": "Private Loans y/y",
+          "datetime": "2026-12-30T04:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -169,43 +129,11 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 5,
+      "unknown_score": 1,
       "events": [
         {
-          "title": "CBI Realized Sales",
-          "datetime": "2026-12-21T06:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Current Account",
-          "datetime": "2026-12-22T02:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Final GDP q/q",
-          "datetime": "2026-12-22T02:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Higher",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Public Sector Net Borrowing",
-          "datetime": "2026-12-22T02:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Revised Business Investment q/q",
-          "datetime": "2026-12-22T02:00:00-05:00",
+          "title": "Nationwide HPI m/m",
+          "datetime": "2026-12-30T02:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -218,62 +146,30 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 10,
+      "unknown_score": 3,
       "events": [
         {
-          "title": "BOJ Core CPI y/y",
-          "datetime": "2026-12-22T00:00:00-05:00",
+          "title": "BOJ Summary of Opinions",
+          "datetime": "2026-12-27T18:50:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
           "strength": "Unknown"
         },
         {
-          "title": "Monetary Policy Meeting Minutes",
-          "datetime": "2026-12-22T18:50:00-05:00",
+          "title": "Prelim Industrial Production m/m",
+          "datetime": "2026-12-27T18:50:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
-          "indicator_direction": "Neutral",
+          "indicator_direction": "Higher",
           "strength": "Unknown"
         },
         {
-          "title": "SPPI y/y",
-          "datetime": "2026-12-23T18:50:00-05:00",
+          "title": "Retail Sales y/y",
+          "datetime": "2026-12-27T18:50:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "BOJ Gov Ueda Speaks",
-          "datetime": "2026-12-23T22:44:00-05:00",
-          "impact": "High",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Tokyo Core CPI y/y",
-          "datetime": "2026-12-24T18:30:00-05:00",
-          "impact": "Medium",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Unemployment Rate",
-          "datetime": "2026-12-24T18:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Lower",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Housing Starts y/y",
-          "datetime": "2026-12-25T00:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
+          "indicator_direction": "Higher",
           "strength": "Unknown"
         }
       ]
@@ -286,8 +182,8 @@
       "unknown_score": 1,
       "events": [
         {
-          "title": "UBS Economic Expectations",
-          "datetime": "2026-12-23T04:00:00-05:00",
+          "title": "KOF Economic Barometer",
+          "datetime": "2026-12-30T03:00:00-05:00",
           "impact": "Low",
           "direction": "Unknown",
           "indicator_direction": "Neutral",
@@ -300,75 +196,24 @@
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 5,
-      "events": [
-        {
-          "title": "NHPI m/m",
-          "datetime": "2026-12-22T08:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "GDP m/m",
-          "datetime": "2026-12-23T08:30:00-05:00",
-          "impact": "High",
-          "direction": "Unknown",
-          "indicator_direction": "Higher",
-          "strength": "Unknown"
-        },
-        {
-          "title": "BOC Summary of Deliberations",
-          "datetime": "2026-12-23T13:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        }
-      ]
+      "unknown_score": 0,
+      "events": []
     },
     "AUD": {
       "currency": "AUD",
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 2,
-      "events": [
-        {
-          "title": "Private Sector Credit m/m",
-          "datetime": "2026-12-20T19:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        },
-        {
-          "title": "Monetary Policy Meeting Minutes",
-          "datetime": "2026-12-21T19:30:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        }
-      ]
+      "unknown_score": 0,
+      "events": []
     },
     "NZD": {
       "currency": "NZD",
       "bias": "Neutral",
       "stronger_score": 0,
       "weaker_score": 0,
-      "unknown_score": 1,
-      "events": [
-        {
-          "title": "Credit Card Spending y/y",
-          "datetime": "2026-12-20T21:00:00-05:00",
-          "impact": "Low",
-          "direction": "Unknown",
-          "indicator_direction": "Neutral",
-          "strength": "Unknown"
-        }
-      ]
+      "unknown_score": 0,
+      "events": []
     }
   },
   "pair_bias": {
