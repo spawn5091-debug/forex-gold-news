@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-29T11:31:18.846415+00:00",
+  "updated": "2026-12-29T19:02:40.929557+00:00",
   "count": 19,
   "events": [
     {
@@ -238,7 +238,7 @@
       "impact": "Low",
       "title": "Crude Oil Inventories",
       "actual": "",
-      "forecast": "",
+      "forecast": "-0.5M",
       "previous": "0.8M",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
