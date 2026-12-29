@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-28T20:56:18.419857+00:00",
+  "updated": "2026-12-29T03:29:03.085783+00:00",
   "count": 19,
   "events": [
     {
@@ -148,7 +148,7 @@
       "impact": "Low",
       "title": "Nationwide HPI m/m",
       "actual": "",
-      "forecast": "",
+      "forecast": "-0.1%",
       "previous": "-0.2%",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
@@ -223,7 +223,7 @@
       "impact": "Low",
       "title": "Chicago PMI",
       "actual": "",
-      "forecast": "56.1",
+      "forecast": "56.2",
       "previous": "57.4",
       "direction": "Unknown",
       "indicator_direction": "Higher",
@@ -268,7 +268,7 @@
       "impact": "Low",
       "title": "Unemployment Claims",
       "actual": "",
-      "forecast": "189K",
+      "forecast": "188K",
       "previous": "181K",
       "direction": "Unknown",
       "indicator_direction": "Lower",
