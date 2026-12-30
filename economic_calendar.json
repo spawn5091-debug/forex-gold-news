@@ -1,7 +1,7 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2026-12-29T19:02:40.929557+00:00",
+  "updated": "2026-12-30T00:25:35.769775+00:00",
   "count": 19,
   "events": [
     {
@@ -238,7 +238,7 @@
       "impact": "Low",
       "title": "Crude Oil Inventories",
       "actual": "",
-      "forecast": "-0.5M",
+      "forecast": "0.5M",
       "previous": "0.8M",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
@@ -283,7 +283,7 @@
       "impact": "Low",
       "title": "Natural Gas Storage",
       "actual": "",
-      "forecast": "",
+      "forecast": "-92B",
       "previous": "-101B",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
