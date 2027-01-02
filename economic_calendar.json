@@ -1,8 +1,8 @@
 {
   "source": "ForexFactory",
   "source_type": "unofficial_feed",
-  "updated": "2027-01-01T23:58:18.639982+00:00",
-  "count": 19,
+  "updated": "2027-01-02T05:36:45.260075+00:00",
+  "count": 20,
   "events": [
     {
       "id": null,
@@ -285,6 +285,21 @@
       "actual": "",
       "forecast": "-92B",
       "previous": "-101B",
+      "direction": "Unknown",
+      "indicator_direction": "Neutral",
+      "strength": "Unknown"
+    },
+    {
+      "id": null,
+      "date": "2027-01-02T09:00:00-05:00",
+      "time": "",
+      "datetime": "2027-01-02T09:00:00-05:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "President Trump Speaks",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
       "direction": "Unknown",
       "indicator_direction": "Neutral",
       "strength": "Unknown"
